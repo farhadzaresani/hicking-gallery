@@ -1,4 +1,4 @@
-# Azki Service — Next.js App
+# Hicking Gallery — Next.js App
 
 A small Next.js (App Router) application showcasing a gallery with URL‑driven modal routing, smooth transitions, and client‑side theme persistence.
 
